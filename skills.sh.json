@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Explain",
+      "description": "One command that turns a pile of notes, docs or code into a page someone can act on, with every claim quoted from its source line and checked.",
+      "skills": [
+        "explain"
+      ]
+    }
+  ]
+}

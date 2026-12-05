@@ -1,0 +1,15 @@
+{
+  "name": "explain",
+  "owner": {
+    "name": "Paldom",
+    "url": "https://github.com/Paldom"
+  },
+  "plugins": [
+    {
+      "name": "explain",
+      "source": ".",
+      "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader, with every claim quoted from its source line and checked by a script.",
+      "category": "development"
+    }
+  ]
+}

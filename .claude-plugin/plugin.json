@@ -1,0 +1,11 @@
+{
+  "name": "explain",
+  "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader, with every claim quoted from its source line and checked by a script.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Paldom",
+    "url": "https://github.com/Paldom"
+  },
+  "homepage": "https://github.com/Paldom/explain",
+  "license": "MIT"
+}
