@@ -1,0 +1,27 @@
+{
+  "title": "A brief or overview: the answer on top, the quoted source lines below",
+  "kind": "pyramid",
+  "items": [
+    {
+      "label": "In one line",
+      "detail": "the answer, in 30 words at most",
+      "accent": true
+    },
+    {
+      "label": "In one minute",
+      "detail": "240 words at most, complete on its own"
+    },
+    {
+      "label": "Body",
+      "detail": "the reasons, or a map of the parts"
+    },
+    {
+      "label": "Coverage",
+      "detail": "what was read, skimmed and never opened"
+    },
+    {
+      "label": "Sources",
+      "detail": "file, line and the exact words, one line each"
+    }
+  ]
+}

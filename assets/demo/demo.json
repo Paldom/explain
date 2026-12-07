@@ -1,0 +1,30 @@
+{
+  "title": "/explain: 73 lines of notes to a one-page brief",
+  "cols": 72,
+  "rows": 19,
+  "steps": [
+    {
+      "prompt": "/explain cutover-notes.md for Dana, who decides tomorrow and has two minutes",
+      "mark": "ask"
+    },
+    {
+      "tool": "Write(EXPLAIN.md)",
+      "out": [
+        "Wrote 37 lines to EXPLAIN.md"
+      ]
+    },
+    {
+      "tool": "Bash(check_explain.py EXPLAIN.md --shape brief --minutes 2)",
+      "out": [
+        "words above Sources: 291 of 476",
+        "OK: 0 error(s), 0 note(s)"
+      ],
+      "secs": 1.0,
+      "mark": "check"
+    },
+    {
+      "say": "I wrote Dana's brief to `EXPLAIN.md`. My recommendation differs from the team's: **Tuesday 16 June, not Friday**. The load test ran 200 virtual users; last year's first holiday Saturday peaked at 4,800 sessions.",
+      "mark": "answer"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Material goes in, one checked page comes out",
+  "direction": "LR",
+  "groups": [
+    {
+      "id": "material",
+      "title": "Your material"
+    },
+    {
+      "id": "skill",
+      "title": "/explain"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "you",
+      "label": "You",
+      "sub": "one line",
+      "icon": "user"
+    },
+    {
+      "id": "notes",
+      "label": "Notes and docs",
+      "icon": "document",
+      "group": "material"
+    },
+    {
+      "id": "repo",
+      "label": "A repository or tool",
+      "icon": "code",
+      "group": "material"
+    },
+    {
+      "id": "agent",
+      "label": "Your agent",
+      "icon": "chat",
+      "group": "skill"
+    },
+    {
+      "id": "check",
+      "label": "Check script",
+      "sub": "quotes, limits, links",
+      "icon": "check",
+      "group": "skill"
+    },
+    {
+      "id": "page",
+      "label": "One page",
+      "sub": "brief, overview or tutorial",
+      "icon": "document",
+      "accent": true
+    },
+    {
+      "id": "reader",
+      "label": "The reader",
+      "sub": "decides, starts work, learns",
+      "icon": "users"
+    }
+  ],
+  "edges": [
+    {
+      "from": "you",
+      "to": "agent",
+      "step": 1
+    },
+    {
+      "from": "notes",
+      "to": "agent",
+      "step": 2
+    },
+    {
+      "from": "repo",
+      "to": "agent"
+    },
+    {
+      "from": "agent",
+      "to": "page",
+      "step": 3
+    },
+    {
+      "from": "check",
+      "to": "page",
+      "step": 4
+    },
+    {
+      "from": "page",
+      "to": "reader",
+      "step": 5
+    }
+  ],
+  "steps": {
+    "1": "Name the material and the reader",
+    "2": "Survey it, locate each fact",
+    "3": "Test the answer, write it",
+    "4": "Verify quotes and word limits",
+    "5": "Read it and act"
+  },
+  "layout": "columns"
+}

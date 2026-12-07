@@ -7,6 +7,17 @@ versioning: [SemVer](https://semver.org) on the plugin manifest
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-07
+
+### Changed
+- README restructured as a landing page: hook, navigation row, an overview picture, a benefits
+  list, then the quick start with the demo after the first command; feature, comparison,
+  measurement and workflow tables; a limits list. `docs/measurements.md` adds the side run's
+  requests and where each number comes from.
+- The demo is now a mocked session compiled from `assets/demo/demo.json`, in place of the VHS
+  tape. Two illustrations (the whole flow, the page's layers) are compiled from specs in
+  `assets/`. All three share one theme; `assets/README.md` says how to render them.
+
 ## [0.1.0] - 2026-12-05
 
 ### Added
