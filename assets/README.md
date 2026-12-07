@@ -10,6 +10,7 @@ and commit both. The icon is its own source and keeps its own palette.
 | `demo/demo.gif` | `demo/demo.json` (storyboard) | `cast-storyboard`, then `cast-render` ([terminaltor](https://github.com/Paldom/terminaltor)) |
 | `overview.png` | `overview.spec.json` | `illustration-draw` (diagram-skills) |
 | `page-anatomy.png` | `page-anatomy.spec.json` | `illustration-draw` (diagram-skills) |
+| `social-preview.png` | `social-preview.spec.json` | `illustration-draw` (diagram-skills) |
 | `icon.svg` | the file is its own source | `icon-draw` ([icon-designer-skills](https://github.com/Paldom/icon-designer-skills)) |
 
 ## The demo is mocked
@@ -44,3 +45,9 @@ shapes, the check, and the frame's layers and limits. Change them there first.
 page is text: tables, lists and the workflow steps.
 
 Only the demo moves. Keep the illustrations static.
+
+## The social card
+
+`social-preview.png` is the repository's link preview: a three-card `flow` at 1280 by 640
+pixels, the size GitHub asks for, in the same theme. GitHub has no API for it. After
+rendering, upload the file by hand under Settings, General, Social preview.

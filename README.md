@@ -16,7 +16,7 @@
   <img src="assets/overview.png" alt="Your material and one line from you go to the agent; it writes one page, a script checks it, the reader acts on it" width="720">
 </p>
 
-`/explain` is an [Agent Skill](https://agentskills.io) for Claude Code and other agents that load skills. It is for whoever has to hand someone a page: a lead briefing a decision-maker, an engineer onboarding a teammate, a maintainer documenting a tool. Given a long prompt, a strong model passes the same checks without it; `/explain` saves you the prompt, and a bundled script checks the quotes and word limits before the agent reports back.
+`/explain` is an [Agent Skill](https://agentskills.io) for Claude Code and other agents that load skills. It is for whoever has to hand someone a page: a lead briefing a decision-maker, an engineer onboarding a teammate, a maintainer documenting a tool. Given a long prompt, the three models tested show no measured difference without it; `/explain` saves you the prompt, and a bundled script checks the quotes and word limits before the agent reports back.
 
 ## What you get
 
@@ -24,7 +24,7 @@
 - ⚠️ **The caveat is not buried.** A limit that could reverse the answer goes on top, beside the claim.
 - 🧾 **Figures from your material trace to a line.** Briefs and overviews quote file, line and exact words, and a script checks each quote.
 - ⏱️ **The page fits the reader's time.** Name the minutes they have, and the words are counted against them.
-- ⌨️ **One line replaces a long prompt.** On Opus 5.5 a request of 17 to 32 words passed 18 of 18 runs with it and 6 of 18 without: [side run](#compared-with-a-long-prompt).
+- ⌨️ **A short request replaces a long prompt.** On Opus 5.5 a request of 17 to 32 words passed 18 of 18 runs with it and 6 of 18 without: [side run](#compared-with-a-long-prompt).
 
 ## Quick start
 
@@ -60,7 +60,7 @@ Other ways to install:
 | --- | --- |
 | skills CLI, chosen agents | `npx skills add Paldom/explain -a codex -a pi` |
 | GitHub CLI 2.90 or later | `gh skill install Paldom/explain` |
-| GitHub CLI, pinned release | `gh skill install Paldom/explain explain --pin v0.1.1` |
+| GitHub CLI, pinned release | `gh skill install Paldom/explain explain --pin v0.1.2` |
 | Claude Code plugin | `/plugin marketplace add Paldom/explain`, then `/plugin install explain@explain` |
 
 ## Skills
@@ -91,7 +91,7 @@ These are the layers of a brief or an overview. A tutorial keeps the two top lay
 | **A body for the shape** | The reasons behind a brief, the map of the parts in an overview, or the steps of a tutorial. |
 | **Sources you can open** | In briefs and overviews, figures, dates and statuses taken from the material carry a marker to a source line you can open, and the script rejects an unmarked figure in the two top layers. A number the agent counted itself is labelled as its own. |
 | **Stated coverage** | Briefs and overviews say what was skimmed, never opened or missing from the sources, so silence is not read as full coverage. |
-| **Limits that are counted** | One line of at most 30 words, one minute of at most 240, and the whole page against the minutes or word limit you give. |
+| **Limits that are counted** | One line of at most 30 words, one minute of at most 240, and everything above the source list against the minutes or word limit you give. |
 | **Tutorials backed by a run** | Each step shows what the learner should see, taken from a saved run. A step that was not run is marked unverified. |
 | **Material treated as data** | The skill tells the agent to report instructions found inside the material, never to follow them, and to run commands taken from it only on your own project or with your agreement. It is told to ask before anything that installs software, deletes data, needs elevated rights or connects beyond your machine. |
 
@@ -147,7 +147,7 @@ The agent's workflow has seven steps. Test the top is where a buried caveat is f
 The script verifies that:
 
 - the two top layers are within their word limits, and the page fits the reader's budget
-- every quote is at the line it names
+- every quote is at the line it names, give or take two lines
 - every marker has a source and every source is used
 - links resolve
 - a tutorial's shown output is in the saved run
@@ -165,7 +165,7 @@ The script verifies that:
 
 ```text
 skills/explain/      the skill: SKILL.md, references/, scripts/, evals/
-assets/              icon, demo storyboard and GIF, two illustrations and their specs
+assets/              icon, demo storyboard and GIF, two illustrations, the social card, their specs
 docs/                measurement notes, authoring guide, eval methodology, README standard, deployment
 scripts/             the gate: validator, eval scorer, live harness, self-checks
 skills.sh.json       skills.sh repo-page customization (groupings)

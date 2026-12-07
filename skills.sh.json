@@ -4,7 +4,7 @@
   "groupings": [
     {
       "title": "Explain",
-      "description": "One command that turns a pile of notes, docs or code into a page someone can act on, with every claim quoted from its source line and checked.",
+      "description": "One command that turns a pile of notes, docs or code into a page someone can act on. Briefs and overviews quote each source by file and line, and a script locates every quote.",
       "skills": [
         "explain"
       ]

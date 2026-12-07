@@ -1,0 +1,10 @@
+{
+  "archetype": "flow",
+  "canvas": {"w": 1280, "h": 640},
+  "title": "Material goes in, one checked page comes out",
+  "items": [
+    {"label": "Notes, docs, code", "detail": "more than the reader will read", "icon": "folder"},
+    {"label": "/explain", "detail": "one command in your agent", "icon": "chat"},
+    {"label": "One checked page", "detail": "sources quoted by file and line", "icon": "document", "accent": true}
+  ]
+}

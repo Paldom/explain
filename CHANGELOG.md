@@ -7,6 +7,19 @@ versioning: [SemVer](https://semver.org) on the plugin manifest
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-07
+
+### Added
+- `assets/social-preview.png`, the repository's link preview, compiled from a spec in the same
+  theme as the README's illustrations. Uploading it is a manual step in the repository settings.
+
+### Fixed
+- The listing descriptions (plugin manifest, marketplace entry, skills.sh grouping) said every
+  claim is quoted and checked. They now say what the skill does: briefs and overviews quote each
+  source by file and line, and a script locates every quote.
+- README wording made exact in four places: the pitch, one benefit line, what the word limit
+  counts, and how close to its line a quote must be.
+
 ## [0.1.1] - 2026-12-07
 
 ### Changed

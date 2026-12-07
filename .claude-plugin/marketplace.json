@@ -8,7 +8,7 @@
     {
       "name": "explain",
       "source": ".",
-      "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader, with every claim quoted from its source line and checked by a script.",
+      "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader. Briefs and overviews quote each source by file and line, and a script locates every quote.",
       "category": "development"
     }
   ]

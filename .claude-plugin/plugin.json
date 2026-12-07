@@ -1,7 +1,7 @@
 {
   "name": "explain",
-  "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader, with every claim quoted from its source line and checked by a script.",
-  "version": "0.1.1",
+  "description": "One command, /explain, that turns sprawling notes, docs or code into a layered brief, overview or tutorial for a named reader. Briefs and overviews quote each source by file and line, and a script locates every quote.",
+  "version": "0.1.2",
   "author": {
     "name": "Paldom",
     "url": "https://github.com/Paldom"
